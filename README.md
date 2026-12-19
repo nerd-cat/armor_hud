@@ -1,5 +1,7 @@
 # Mineclonia Armor HUD
 
+[![ContentDB](https://content.luanti.org/packages/Senal-D-A-Gunaratna/armor_hud/shields/downloads/)](https://content.luanti.org/packages/Senal-D-A-Gunaratna/armor_hud/)
+
 A lightweight, server-side armor HUD for [Mineclonia](https://github.com/mineclonia/mineclonia).
 It shows the armor a player is actually wearing, using the item textures that
 Mineclonia and armor-providing mods have already registered.
@@ -91,8 +93,9 @@ Validation rules:
 
 Only visible (equipped) pieces are laid out. The HUD uses a fixed x (currently
 `-596` from screen center, `64` px to the left when an offhand item makes the
-offhand HUD appear). Its bottom edge is flush with the screen bottom; edit
-`ARMOR_HUD_BOTTOM_GAP` in `src/player.lua` to add a gap.
+offhand HUD appear). Its cells share the hotbar/offhand slot's vertical center
+(`y = -32`), so the bottom edge sits 2 px above the screen bottom by default;
+edit `OFFHAND_CENTER_Y` in `src/player.lua` to move it.
 
 ## How it works
 
